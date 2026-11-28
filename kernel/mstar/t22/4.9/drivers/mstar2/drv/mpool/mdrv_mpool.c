@@ -217,7 +217,7 @@ static long                     _MDrv_MPOOL_Ioctl(struct file *filp, unsigned in
 static long Compat_MDrv_MPOOL_Ioctl(struct file *filp, unsigned int cmd, unsigned long arg);
 #endif
 
-//Add by austin, remove linux page from pfn range
+//Add by abc123, remove linux page from pfn range
 static inline int mpool_io_remap_range(struct vm_area_struct *vma, unsigned long addr,
                 unsigned long pfn, unsigned long size, pgprot_t prot);
 
