@@ -2348,7 +2348,7 @@ MSYSTEM_STATIC int __init mod_semutex_init(void)
         class_destroy(semutex_class);
         return s32Ret;
     }
-    //init share page list, add by austin
+    //init share page list, add by abc123
     INIT_LIST_HEAD(&(SemutexDev.share_page_list));
     device_create(semutex_class, NULL, dev, NULL, MOD_SEMUTEX_NAME);
 
